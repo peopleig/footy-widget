@@ -1,0 +1,92 @@
+# Private configuration and credentials (keep the public template).
+.env
+.env.*
+!.env.example
+credentials.env
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local runtime state, downloaded tools, packaging and Meson output.
+/.runtime/**
+/dist/**
+/build/**
+/build-*/**
+/_build/**
+**/meson-private/**
+**/meson-logs/**
+**/meson-info/**
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+*.gresource
+*.o
+*.a
+*.so
+*.so.*
+*.deb
+*.shell-extension.zip
+
+# Python environments, bytecode, test/lint/coverage caches and reports.
+**/__pycache__/**
+*.py[cod]
+**/.venv/**
+**/venv/**
+**/env/**
+**/.tox/**
+**/.nox/**
+**/.pytest_cache/**
+**/.ruff_cache/**
+**/.mypy_cache/**
+**/.cache/**
+**/htmlcov/**
+.coverage
+.coverage.*
+coverage.xml
+*.egg-info/**
+
+# App databases, journals, logs and transient process files.
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+*.pid
+*.sock
+*.fetch.lock
+
+# Optional local verification reports and generated design previews.
+# Runtime UI/resources under data/ and artwork/fonts under assets/ stay public.
+/docs/**
+
+# Root-level reference screenshots; bundled artwork stays in assets/.
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+
+# Machine-local agent, cloud, editor and OS files.
+/.agents/**
+/.aws/**
+/.codex/**
+**/.idea/**
+**/.vscode/**
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.bak
+
+# Keep ALL Markdown available for Git, even inside ignored output folders.
+# Reopen directories so Git can discover these nested Markdown files.
+!*/
+!*.md
+!*.MD
+!*.markdown
+!*.MARKDOWN
