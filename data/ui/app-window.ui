@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <requires lib="Adw" version="1.0"/>
+  <object class="AdwApplicationWindow" id="window">
+    <property name="title">Footy Widget</property>
+    <property name="icon-name">io.github.footywidget.App</property>
+    <property name="default-width">1170</property>
+    <property name="default-height">850</property>
+    <style><class name="footy"/></style>
+    <property name="content">
+      <object class="AdwToastOverlay" id="toast">
+        <property name="child">
+          <object class="GtkOverlay" id="overlay">
+            <property name="child">
+              <object class="GtkBox">
+                <property name="orientation">vertical</property>
+                <child>
+                  <object class="AdwHeaderBar" id="header">
+                    <property name="title-widget"><object class="GtkLabel"><property name="label">FOOTY WIDGET</property><style><class name="eyebrow"/></style></object></property>
+                    <child type="end"><object class="GtkLabel" id="mode_badge"><style><class name="badge"/><class name="demo-badge"/></style></object></child>
+                    <child type="end"><object class="GtkButton" id="theme_button"><property name="icon-name">weather-clear-night-symbolic</property><property name="tooltip-text">Toggle light / dark theme</property><style><class name="flat"/></style></object></child>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkBox">
+                    <property name="vexpand">true</property>
+                    <child>
+                      <object class="GtkBox" id="sidebar">
+                        <property name="orientation">vertical</property><property name="spacing">6</property><property name="width-request">180</property>
+                        <style><class name="sidebar"/></style>
+                        <child><object class="GtkLabel"><property name="label">⚽ footy.</property><property name="xalign">0</property><style><class name="brand"/></style></object></child>
+                        <child><object class="GtkLabel"><property name="label">A LITTLE CLOSER TO THE GAME</property><property name="xalign">0</property><style><class name="wordmark-note"/></style></object></child>
+                        <child><object class="GtkBox" id="navigation"><property name="orientation">vertical</property><property name="spacing">7</property><property name="margin-top">30</property></object></child>
+                        <child><object class="GtkBox"><property name="vexpand">true</property></object></child>
+                        <child><object class="GtkLabel"><property name="label">Made for matchdays.&#10;Your clubs, quietly on your desktop.</property><property name="wrap">true</property><property name="xalign">0</property><style><class name="help-box"/><class name="small"/></style></object></child>
+                        <child><object class="GtkLabel"><property name="label">FOOTY WIDGET / 0.6</property><property name="xalign">0</property><style><class name="eyebrow"/></style></object></child>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="GtkScrolledWindow" id="scroll">
+                        <property name="hscrollbar-policy">never</property><property name="hexpand">true</property>
+                        <property name="child">
+                          <object class="GtkBox" id="content">
+                            <property name="orientation">vertical</property><property name="spacing">20</property>
+                            <property name="margin-start">28</property><property name="margin-end">28</property><property name="margin-top">28</property><property name="margin-bottom">28</property>
+                          </object>
+                        </property>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+              </object>
+            </property>
+          </object>
+        </property>
+      </object>
+    </property>
+  </object>
+</interface>

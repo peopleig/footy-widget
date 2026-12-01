@@ -1,0 +1,7 @@
+<gresources>
+  <gresource prefix="/io/github/footywidget">
+    <file alias="ui/app-window.ui">data/ui/app-window.ui</file>
+    <file alias="style.css">data/style.css</file>
+    <file alias="icons/scalable/apps/io.github.footywidget.App.svg">assets/Football.svg</file>
+  </gresource>
+</gresources>

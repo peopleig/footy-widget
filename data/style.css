@@ -1,0 +1,126 @@
+/* Flat, app-scoped colours. GTK 4.14 / libadwaita 1.5 compatible. */
+.footy { background: #fff9ef; color: #25352f; }
+.footy headerbar { background: #fff9ef; box-shadow: none; }
+.footy .sidebar { background: #f1f0e5; padding: 20px 15px; border-right: 1px solid #dfdfd0; }
+.footy .brand { font-size: 17.25pt; font-weight: 900; letter-spacing: -1px; }
+.footy .wordmark-note { font-size: 7.5pt; letter-spacing: 2px; font-weight: 800; color: #67746b; }
+.footy .nav-button { padding: 12px 14px; border-radius: 12px; font-weight: 650; background: transparent; box-shadow: none; border: none; }
+.footy .nav-button:hover { background: #e5e7d8; }
+.footy .nav-button.active { background: #244e3e; color: #fffdf2; }
+.footy .eyebrow { font-size: 7.5pt; letter-spacing: 1.5px; font-weight: 800; color: #647166; }
+.footy .page-title { font-size: 24pt; font-weight: 900; letter-spacing: -1px; }
+.footy .subtitle { color: #667469; font-size: 9.75pt; }
+.footy .section-title { font-size: 12.75pt; font-weight: 800; }
+.footy .muted { color: #657067; }
+.footy .small { font-size: 8.25pt; }
+.footy .badge { border-radius: 7px; padding: 5px 9px; font-size: 7.5pt; font-weight: 800; letter-spacing: .5px; }
+.footy .demo-badge { background: #ece9da; color: #555e4e; }
+.footy .live-badge { background: #fffaf0; color: #235c42; }
+.footy .green-badge { background: #d8ead8; color: #244b36; }
+.footy .panel-preview { background: #283d32; color: #fffbed; border-radius: 13px; padding: 13px 18px; }
+.footy .panel-preview .eyebrow { color: #c2d4bd; }
+.footy .panel-score { font-family: monospace; font-weight: 800; font-size: 10.5pt; }
+.footy .hero { background: #f7d979; border: 1px solid #e6c466; border-radius: 20px; padding: 19px 23px; }
+.footy .score { font-size: 42.75pt; font-weight: 900; letter-spacing: -2px; font-feature-settings: "tnum"; }
+.footy .team-name { font-size: 11.25pt; font-weight: 800; }
+.footy .crest { border-radius: 14px 14px 21px 21px; font-size: 10.5pt; font-weight: 900; padding: 17px 11px; min-width: 36px; color: #fffdf2; }
+.footy .crest.coral { background: #b83e37; }
+.footy .crest.blue { background: #3766a1; }
+.footy .crest.purple { background: #735785; }
+.footy .club-card { background: #fffdf7; border: 1px solid #e4dfcf; border-radius: 17px; padding: 16px; }
+.footy .club-card .crest { padding: 11px 5px; min-width: 31px; font-size: 9pt; border-radius: 10px 10px 16px 16px; }
+.footy .mini-score { font-size: 22.5pt; font-weight: 900; font-feature-settings: "tnum"; }
+.footy .primary { background: #254f3e; color: #fffdf3; border: none; box-shadow: none; padding: 10px 16px; border-radius: 10px; font-weight: 750; }
+.footy .primary:hover { background: #34644e; }
+.footy .secondary { background: #edeade; color: #283b30; border: none; box-shadow: none; border-radius: 9px; padding: 8px 12px; font-weight: 650; }
+.footy .secondary:hover { background: #e0e4d6; }
+.footy .hero .secondary { background: #ffedb8; }
+.footy .replay { background: #e8eddf; border-radius: 15px; padding: 16px; }
+.footy .rule-row { background: #fffdf7; border: 1px solid #e4dfcf; border-radius: 12px; padding: 8px 12px; }
+.footy .rank { background: #e5eddc; color: #36513b; border-radius: 8px; padding: 6px 10px; font-weight: 800; }
+.footy .table { background: #fffdf7; border: 1px solid #e4dfcf; border-radius: 16px; padding: 15px; }
+.footy .table-row { border-radius: 9px; padding: 13px 9px; }
+.footy .table-row.favourite { background: #e7efdf; }
+.footy .table-head { color: #677168; font-size: 7.5pt; font-weight: 800; }
+.footy .points { font-weight: 900; }
+.footy .form { font-family: monospace; font-size: 8.25pt; }
+.footy .reaction { background: #f9dc7e; color: #263d30; border: 2px solid #244e3e; border-radius: 14px; padding: 9px 17px; margin: 12px; font-weight: 800; }
+.footy .pitch { background: #37775a; border-radius: 16px; padding: 14px; }
+.footy .player { background: #fff9e7; color: #253d30; border: none; box-shadow: none; border-radius: 10px; padding: 5px; min-width: 65px; }
+.footy .player:hover, .footy .player:focus { background: #ffdb77; outline: 2px solid #1d3d2e; }
+.footy .shirt-number { font-size: 14.25pt; font-weight: 900; }
+.footy .player-name { font-size: 7.5pt; font-weight: 700; }
+.footy .stat-value { font-size: 18pt; font-weight: 850; }
+.footy .help-box { background: #e8eddf; padding: 16px; border-radius: 12px; }
+.footy .footnote { font-size: 8.25pt; color: #6a756a; }
+.footy label.empty { padding: 35px; border-radius: 15px; background: #edeedf; }
+
+/* Honour the system dark theme while retaining the illustrated card palette. */
+.footy.dark { background: #202d26; color: #f4f2e5; }
+.footy.dark headerbar { background: #202d26; color: #f4f2e5; }
+.footy.dark .sidebar { background: #1b261f; border-color: #3a493e; }
+.footy.dark .subtitle, .footy.dark .muted, .footy.dark .eyebrow,
+.footy.dark .footnote, .footy.dark .wordmark-note { color: #bac7b8; }
+.footy.dark .club-card, .footy.dark .rule-row, .footy.dark .table { background: #2d3a30; border-color: #465344; }
+.footy.dark .replay, .footy.dark .help-box, .footy.dark label.empty { background: #344536; }
+.footy.dark .table-row.favourite { background: #3c523c; }
+.footy.dark .hero { color: #25352f; }
+.footy.dark .hero .eyebrow, .footy.dark .hero .muted { color: #526044; }
+.footy.dark .nav-button:hover { background: #344536; }
+.footy.dark .nav-button { color: #e4ecdd; }
+
+/* Finite motion is driven by PriorityCanvas, never a perpetual CSS animation. */
+.footy .priority-handle { background: transparent; border: none; box-shadow: none; font-size: 17.25pt; padding: 8px; border-radius: 8px; }
+.footy .priority-handle:hover, .footy .priority-handle:active { background: #d8ead8; color: #20283b; }
+.footy .priority-lifted { box-shadow: 3px 5px 0 #9aa98d; border-color: #277a56; }
+.footy .priority-insertion { min-height: 3px; background: #277a56; border-radius: 2px; }
+.footy .priority-placeholder { background: #e8eddf; border: 1px dashed #647a60; border-radius: 12px; }
+.footy.dark .priority-placeholder { background: #344536; border-color: #b2c5a5; }
+.footy.dark .priority-insertion { background: #a5d5ac; }
+.footy .priority-handle:focus-visible { outline: 2px solid #277a56; outline-offset: 2px; }
+.footy.dark .table-head { color: #bac7b8; }
+.footy .lineup-player { background: #edeade; color: #20283b; border: none; border-radius: 9px; padding: 10px 14px; box-shadow: none; }
+.footy .lineup-player:focus-visible { outline: 2px solid #277a56; }
+.footy .player-popover { padding: 12px; }
+.footy .stat-changed { background: #ffd45a; color: #20283b; border-radius: 4px; }
+.footy .player { font-size: 7.5pt; min-width: 60px; }
+.footy.dark .lineup-player { background: #344536; color: #f4f2e5; }
+.footy .table-underline { min-height: 3px; background: #277a56; border-radius: 2px; }
+.footy.dark .table-underline { background: #a5d5ac; }
+
+/* Keep system high-contrast colours authoritative; identity is also textual. */
+.footy.high-contrast, .footy.high-contrast headerbar,
+.footy.high-contrast .sidebar, .footy.high-contrast .club-card,
+.footy.high-contrast .hero, .footy.high-contrast .table,
+.footy.high-contrast .rule-row, .footy.high-contrast .help-box,
+.footy.high-contrast .replay, .footy.high-contrast label.empty {
+  background: @window_bg_color; color: @window_fg_color; border-color: @window_fg_color;
+}
+.footy.high-contrast .muted, .footy.high-contrast .subtitle,
+.footy.high-contrast .footnote, .footy.high-contrast .table-head,
+.footy.high-contrast .eyebrow, .footy.high-contrast .wordmark-note {
+  color: @window_fg_color;
+}
+.footy.high-contrast .primary, .footy.high-contrast .nav-button.active {
+  background: @accent_bg_color; color: @accent_fg_color;
+}
+.footy.high-contrast button:focus-visible { outline: 3px solid @window_fg_color; outline-offset: 2px; }
+
+.footy.high-contrast .hero .eyebrow, .footy.high-contrast .hero .muted { color: @window_fg_color; }
+
+
+
+.footy .match-stat-home progress { background: #277a56; }
+.footy .match-stat-away progress { background: #527eaa; }
+.footy progressbar trough { min-height: 7px; }
+
+.footy .reference-card { font-family: "PT Sans"; padding: 24px 16px 16px; border-radius: 18px; }
+.footy .reference-title { font-family: "PT Sans"; font-size: 18pt; font-weight: 700; }
+.footy .reference-fixture { font-family: "PT Sans"; font-size: 12.75pt; font-weight: 700; }
+.footy .reference-meta { font-family: "PT Sans"; font-size: 9pt; font-weight: 700; }
+
+.footy .match-scoreboard { padding: 8px 16px 20px; }
+.footy .match-big-score { font-family: "PT Sans"; font-size: 32pt; font-weight: 700; }
+.footy .match-team-name { font-family: "PT Sans"; font-size: 12pt; font-weight: 700; }
+.footy .match-goals { font-family: "PT Sans"; font-size: 9pt; color: #647166; }
+.footy.dark .match-goals { color: #bbc9c0; }
