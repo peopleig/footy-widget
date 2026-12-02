@@ -1,0 +1,12 @@
+{
+  "uuid": "footy-widget@local",
+  "name": "Footy Widget",
+  "description": "Shared football scores, persistent desktop cards and quiet match reactions. GNOME 46.",
+  "shell-version": [
+    "46"
+  ],
+  "version": 14,
+  "session-modes": [
+    "user"
+  ]
+}
