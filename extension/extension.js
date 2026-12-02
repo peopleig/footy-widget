@@ -30,7 +30,7 @@ export default class FootyExtension extends Extension {
         this.connectors = new Map();
         this.registered = false;
         this.lastContext = '';
-        this.button = new PanelMenu.Button(0.0, 'Footy Widget');
+        this.button = new PanelMenu.Button(0.0, 'footy.');
         this.panel = new St.BoxLayout({style_class: 'footy-panel', y_align: Clutter.ActorAlign.CENTER});
         this.labels = {};
         for (const key of ['home', 'score', 'away', 'phase']) {

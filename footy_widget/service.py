@@ -43,7 +43,7 @@ class DemoService:
             GLib.VariantType.new("(u)"), Gio.DBusCallFlags.NONE, 1000, None)
         if result.unpack()[0] != 1:
             self.connection.unregister_object(self.registration)
-            raise RuntimeError("The Footy Widget shared service is already running")
+            raise RuntimeError("The footy. shared service is already running")
         self.owner_subscription = self.connection.signal_subscribe("org.freedesktop.DBus", "org.freedesktop.DBus", "NameOwnerChanged",
             "/org/freedesktop/DBus", None, Gio.DBusSignalFlags.NONE, self.owner_changed)
         self.notification_subscription = self.connection.signal_subscribe("org.freedesktop.Notifications", "org.freedesktop.Notifications", None,
@@ -304,7 +304,7 @@ class DemoService:
             except GLib.Error:
                 pass  # Keep history if no notification daemon exists; never replay later.
         self.connection.call("org.freedesktop.Notifications", "/org/freedesktop/Notifications", "org.freedesktop.Notifications", "Notify",
-            GLib.Variant("(susssasa{sv}i)", ("Footy Widget · system fallback", self.notification_id, "applications-games-symbolic",
+            GLib.Variant("(susssasa{sv}i)", ("footy. · system fallback", self.notification_id, "applications-games-symbolic",
                 event.get("title", "Match update"), body, ["open", "Open match"], {"transient": GLib.Variant("b", True)}, 5000)),
             None, Gio.DBusCallFlags.NONE, 1500, None, sent)
 
@@ -359,7 +359,7 @@ def main():
         parser.exit(1, f"Cannot start shared service: {error}\n")
     for signum in (signal.SIGINT, signal.SIGTERM):
         GLib.unix_signal_add(GLib.PRIORITY_DEFAULT, signum, lambda: (service.close(), False)[1])
-    print("Footy Widget shared service ready", flush=True)
+    print("footy. shared service ready", flush=True)
     service.loop.run()
 
 

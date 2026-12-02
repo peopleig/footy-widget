@@ -84,7 +84,7 @@ def main():
         desktop = APP_ID+'.desktop'
         if desktop not in favorites:
             shell.set_strv('favorite-apps',list(favorites)+[desktop])
-        print('Pinned Footy Widget with Football.svg in the applications dock')
+        print('Pinned footy. with Football.svg in the applications dock')
     Gio.Settings.sync()
     if args.start:
         connection = Gio.bus_get_sync(Gio.BusType.SESSION,None)

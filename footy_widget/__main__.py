@@ -126,7 +126,7 @@ def main():
     if args.smoke_test:
         from .smoke import schedule_smoke_test
         schedule_smoke_test(app, args.capture_dir, failures)
-    print(f"Footy Widget · {args.provider} · {client.mode} transport", flush=True)
+    print(f"footy. · {args.provider} · {client.mode} transport", flush=True)
     try:
         result = app.run([sys.argv[0]] + (["--gapplication-service"] if args.gapplication_service else []))
     finally:

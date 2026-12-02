@@ -45,7 +45,7 @@ def wait_for(predicate,timeout):
     while time.monotonic()<end:
         if predicate():return
         time.sleep(.05)
-    raise RuntimeError('Timed out waiting for Footy Widget')
+    raise RuntimeError('Timed out waiting for footy.')
 
 
 def worker(seed,duration):
@@ -85,7 +85,7 @@ def main():
         worker(args.worker,args.duration);return 0
     os.chdir(ROOT)
     desktop=Desktop()
-    if not desktop.owner(BUS_NAME):parser.error('Open the installed Footy Widget app first, then run this script again.')
+    if not desktop.owner(BUS_NAME):parser.error('Open the installed footy. app first, then run this script again.')
     original=desktop.snapshot()
     if original.get('demo'):parser.error('Another demo is already running. Wait for it to finish.')
     # Validate the fixture and preferences before interrupting anything.

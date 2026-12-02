@@ -36,7 +36,7 @@ def main():
         subprocess.run([str(ROOT/'scripts/build.sh'),'/usr'],cwd=ROOT,env=env,check=True,stdout=subprocess.DEVNULL)
         control=stage/'DEBIAN'
         control.mkdir()
-        (control/'control').write_text(f'Package: footy-widget\nVersion: {VERSION}\nArchitecture: all\nMaintainer: Footy Widget local project <noreply@localhost>\nDepends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-gdkpixbuf-2.0, fontconfig, gir1.2-adw-1, gir1.2-soup-3.0, gir1.2-secret-1, gjs, gnome-shell (>= 46), gnome-shell (<< 47)\nSection: utils\nPriority: optional\nDescription: Native personal football companion and GNOME desktop widgets\n Shared football scores, persistent cards and quiet match reactions.\n')
+        (control/'control').write_text(f'Package: footy-widget\nVersion: {VERSION}\nArchitecture: all\nMaintainer: footy. local project <noreply@localhost>\nDepends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-gdkpixbuf-2.0, fontconfig, gir1.2-adw-1, gir1.2-soup-3.0, gir1.2-secret-1, gjs, gnome-shell (>= 46), gnome-shell (<< 47)\nSection: utils\nPriority: optional\nDescription: Native personal football companion and GNOME desktop widgets\n Shared football scores, persistent cards and quiet match reactions.\n')
         hashes=[]
         for path in sorted(stage.rglob('*')):
             if path.is_file() and control not in path.parents:

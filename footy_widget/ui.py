@@ -381,8 +381,6 @@ class FootyApplication(Adw.Application):
         if (ROOT / "data/footy-widget.gresource").exists():
             Gtk.IconTheme.get_for_display(Gdk.Display.get_default()).add_resource_path("/io/github/footywidget/icons")
         self.window.connect("close-request", self.close_all)
-        self.mode_badge = builder.get_object("mode_badge")
-        self.mode_badge.set_text("OFFLINE DEMO" if self.client.state.get("demo", True) else "FOOTBALL DATA")
         builder.get_object("theme_button").connect("clicked", lambda unused: self.toggle_theme())
         self.scroll = builder.get_object("scroll")
         self.content = builder.get_object("content")
@@ -502,7 +500,7 @@ class FootyApplication(Adw.Application):
                 self.following_view = None
             clear(self.content)
             getattr(self, f"build_{self.page.lower()}")(state)
-        self.window.set_title("Footy Widget · " + ("Offline demo" if state.get("demo", True) else "Football data"))
+        self.window.set_title("footy.")
         active_instances = {w["id"] for w in state["widgets"]}
         for key, preview in list(self.previews.items()):
             if key not in active_instances:

@@ -1,7 +1,7 @@
 [Desktop Entry]
 Version=1.0
 Type=Application
-Name=Footy Widget
+Name=footy.
 Comment=Your football clubs, quietly on your desktop
 Exec="@BINDIR@/footy-widget"
 Icon=io.github.footywidget.App

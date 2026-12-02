@@ -61,7 +61,7 @@ class Credentials:
         if remember and self.secret:
             try:
                 return self.secret.password_store_sync(self.schema, {"provider": PROVIDER},
-                    self.secret.COLLECTION_DEFAULT, "Footy Widget · football-data.org", token, None)
+                    self.secret.COLLECTION_DEFAULT, "footy. · football-data.org", token, None)
             except Exception:
                 pass
         return False

@@ -29,11 +29,11 @@ def set_autostart(enabled, program=None):
         return
     program = program or executable("footy-widget-service")
     if program is None:
-        raise ValueError("Install Footy Widget before enabling login startup")
+        raise ValueError("Install footy. before enabling login startup")
     path.parent.mkdir(parents=True, exist_ok=True)
     # Desktop Exec quoting follows the desktop-entry specification, not shell syntax.
     quoted = '"' + program.replace('\\', '\\\\').replace('"', '\\"').replace('`', '\\`').replace('$', '\\$') + '"'
-    contents = f"[Desktop Entry]\nType=Application\nName=Footy Widget background tracker\nComment=Restore desktop cards and watch followed matches\nExec={quoted} --login\nIcon={APP_ID}\nTerminal=false\nOnlyShowIn=GNOME;\nX-GNOME-Autostart-enabled=true\n"
+    contents = f"[Desktop Entry]\nType=Application\nName=footy. background tracker\nComment=Restore desktop cards and watch followed matches\nExec={quoted} --login\nIcon={APP_ID}\nTerminal=false\nOnlyShowIn=GNOME;\nX-GNOME-Autostart-enabled=true\n"
     temporary = path.with_suffix(".tmp")
     temporary.write_text(contents)
     temporary.replace(path)
