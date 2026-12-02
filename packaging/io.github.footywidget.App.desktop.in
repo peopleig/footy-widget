@@ -1,0 +1,22 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Footy Widget
+Comment=Your football clubs, quietly on your desktop
+Exec="@BINDIR@/footy-widget"
+Icon=io.github.footywidget.App
+Terminal=false
+Categories=Utility;
+Keywords=football;soccer;scores;widgets;
+StartupNotify=true
+StartupWMClass=io.github.footywidget.App
+DBusActivatable=true
+Actions=Settings;StopTracking;
+
+[Desktop Action Settings]
+Name=Settings
+Exec="@BINDIR@/footy-widget" --settings
+
+[Desktop Action StopTracking]
+Name=Stop Tracking
+Exec="@BINDIR@/footy-widget" --stop-tracking

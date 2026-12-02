@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=io.github.footywidget.Demo
+Exec="@BINDIR@/footy-widget-service" --provider football-data.org

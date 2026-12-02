@@ -1,0 +1,5 @@
+#!/usr/bin/python3
+import sys
+sys.path.insert(0, @DATA_ROOT@)
+from footy_widget.service import main
+main()
