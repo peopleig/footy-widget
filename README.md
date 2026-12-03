@@ -43,7 +43,7 @@ Could not get data for the domestic knockout cups on the free tier, will try to 
 The app allows you to move them around and arrange all the widgets in a 5x4 grid on your desktop. Stacking is not allowed  
 Allows you to choose the colors of the background, text and border. Can also use a image for the background, which is why there's flowers on every single one of them. I like flowers.  
 
-My desktop layout looks like this right now, the way I like it.  
+My desktop layout looks like this right now, the way I like it (btw I made that wallpaper myself)  
 ![Bg](./examples/desktop.jpg)  
 
 ## A bit of details
@@ -81,5 +81,8 @@ The build performs basic packaging work:
 The demo is a single python script, `scripts/test_everything.py`, which, contrary to its name, is not a test.  
 It basically simulates a match over 2 minutes and the user can observe if all the features are working, and how everything looks during a match.  
 
-
-
+## Future
+The main UI of the app itself is kinda shit  
+Most of the further work will be regarding that, but since I'm not a designer, there's a solid chance that, while looking wildly different from the current version, it continues to be shit.  
+The other big issue is regarding compatibility across different distros and DEs, so I'll be focusing on that as well.  
+Finally, there's a lot of bugs with the moving around of widgets, the top panel scores and the popups, because I messing with the GNOME Shell a bit (the logging in and out is extremely frustrating - damn the cache). Need to fix all of that  
