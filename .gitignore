@@ -83,10 +83,4 @@ Thumbs.db
 *~
 *.bak
 
-# Keep ALL Markdown available for Git, even inside ignored output folders.
-# Reopen directories so Git can discover these nested Markdown files.
-!*/
-!*.md
-!*.MD
-!*.markdown
-!*.MARKDOWN
+local_docs/
