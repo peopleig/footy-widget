@@ -29,14 +29,57 @@ I have not tested any other distros or DEs, because, frankly, no one cares - shi
 
 ## Widgets
 The reason I wanted to make this were the widgets. **FotMob** provides these really cool widgets which I use on my phone, and I wanted something similar for my laptop.  
+DATA: The widgets are 304 x 208 logical pixels (clanker chose this comfortable size, I did not object, it is what it is)  
 Below shown are the widgets:  
 
-| ![Image 1](./examples/Man_Utd.png) | ![Image 2](./examples/Barca.png) |
+| ![United](./examples/Man_Utd.png) | ![Barca](./examples/Barca.png) |
 | :---: | :---: |
-| ![Image 3](./examples/Real_Madrid.png) | ![Image 4](./examples/Bayern.png) |   
+| ![RM](./examples/Real_Madrid.png) | ![Bayern](./examples/Bayern.png) |   
 
+(Swear I'm not glory hunting, I'm a Man United fan)  
 It shows the upcoming match, home or away, the time and the opposition. If the match is going on, it shows the current score and time.  
 Also shows the form and the standings in the leagues.  
 Could not get data for the domestic knockout cups on the free tier, will try to get those in further versions  
 The app allows you to move them around and arrange all the widgets in a 5x4 grid on your desktop. Stacking is not allowed  
 Allows you to choose the colors of the background, text and border. Can also use a image for the background, which is why there's flowers on every single one of them. I like flowers.  
+
+My desktop layout looks like this right now, the way I like it.  
+![Bg](./examples/desktop.jpg)  
+
+## A bit of details
+These desktop widgets need a Shell extension, because the real cards are not GTK windows which are kept open behind everything. They're drawing objects created inside the GNOME Shell (by `extension/cards.js`)  
+
+The GNOME Shell uses Clutter and St for these objects.  
+Basically the extension creates a layer in `global.window_group` and keeps that layer below ordinary application windows, excluding the desktop-type windows. Had to do this carefully because there were a few bugs in between which forced these cards above my current working windows.   
+Had a lot of padding and spacing issues, so had to keep two separate stylesheets, `data/style.css` for the app and `extension/stylesheet.css` for the Shell.  
+
+### Regarding scheduling and request limits
+I had to be a bit stingy with the requests and live updates because the free tiers have a pretty strict allowance and rate limit.  
+During a live match, the tracker puts in requests for the score and general updates every 2 minutes.  
+There are separate schedules for standings, cached team info (like form and loans/transfers) and other details.  
+Between matches, the tracker schedules a daily discover check or a wakeup shortly before the next followed kickoff. A timer can sleep until that deeadline.  
+
+### Storage and event handling
+The state is simply the collection of the priorities, matches, followed teams, widget settings and stuff. 
+Using SQLite (no need for the big guns, just need to store preferences, cached data, a bit of quota bookkeeping, etc.)  
+
+Events are also important, stuff like a goal, yellow/red card, offside, VAR overruling, penalty, etc.   
+Dedicated popups for each of these events show up, I tried to design them well, but they're kinda stock right now. Will add a feature to allow custom animations and popups.  
+App allows you to keep quiet hours and DND which stops the popups from being pushed onto your screen.  
+
+### The build
+Most application code is Js and Python, and building does not make one single native executable  
+The build performs basic packaging work:
+- Meson reads the `meson.build` and creates the build rules
+- Ninja runs the required tasks
+- `glib-compile-resources` bundles the XML layout, CSS and application icon into a `.gresource` file
+- Launcher and desktop/D-Bus templates receive the chosen installation paths
+- Installation copies the code, resources, extension, fonts and launchers into place
+- The setup helper handles user configuration and desktop registration  
+
+### Demo
+The demo is a single python script, `scripts/test_everything.py`, which, contrary to its name, is not a test.  
+It basically simulates a match over 2 minutes and the user can observe if all the features are working, and how everything looks during a match.  
+
+
+
